@@ -1,6 +1,7 @@
 ---
 title: "Practical 1 Exercises"
 author: "Harmony Bath"
+formal: html
 ---
 
 Installing packages:
@@ -33,11 +34,11 @@ n <- 6.02214076e23
 l <- FALSE
 
 print(paste("variable c =", c))
-print(paste("variable class =", class(c)))
+print(paste("class of c =", class(c)))
 print(paste("variable n =", n))
-print(paste("variable class =", class(n)))
+print(paste("class of n =", class(n)))
 print(paste("variable l =", l))
-print(paste("variable class =", class(l)))
+print(paste("class of l =", class(l)))
 ```
 
 ```{r}

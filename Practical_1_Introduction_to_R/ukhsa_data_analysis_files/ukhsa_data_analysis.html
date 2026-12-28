@@ -115,6 +115,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(tidyverse)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
+<pre><code>Warning: package 'tidyverse' was built under R version 4.6.2</code></pre>
+</div>
+<div class="cell-output cell-output-stderr">
 <pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
 ✔ dplyr     1.2.1     ✔ readr     2.2.0
 ✔ forcats   1.0.1     ✔ stringr   1.6.0
@@ -126,11 +129,14 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 ✖ dplyr::lag()    masks stats::lag()
 ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(gt)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(gt)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="cell-output cell-output-stderr">
+<pre><code>Warning: package 'gt' was built under R version 4.6.2</code></pre>
+</div>
 </div>
 <p>UKHSA data:</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>lead_exposure <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"data/ukhsa-chart-download-lead_exposure.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a>lead_exposure <span class="ot">&lt;-</span> <span class="fu">read_csv</span>(<span class="st">"data/ukhsa-chart-download-lead_exposure.csv"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>Rows: 10 Columns: 13
 ── Column specification ────────────────────────────────────────────────────────
@@ -142,25 +148,25 @@ lgl  (1): in_reporting_delay_period
 ℹ Use `spec()` to retrieve the full column specification for this data.
 ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.</code></pre>
 </div>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb6"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="fu">gt</span>(<span class="fu">head</span>(lead_exposure, <span class="dv">10</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb8"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="fu">gt</span>(<span class="fu">head</span>(lead_exposure, <span class="dv">10</span>))</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
-<div id="eqkkidwrck" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#eqkkidwrck table {
+<div id="snuqctiewt" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#snuqctiewt table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#eqkkidwrck thead, #eqkkidwrck tbody, #eqkkidwrck tfoot, #eqkkidwrck tr, #eqkkidwrck td, #eqkkidwrck th {
+#snuqctiewt thead, #snuqctiewt tbody, #snuqctiewt tfoot, #snuqctiewt tr, #snuqctiewt td, #snuqctiewt th {
   border-style: none;
 }
 
-#eqkkidwrck p {
+#snuqctiewt p {
   margin: 0;
   padding: 0;
 }
 
-#eqkkidwrck .gt_table {
+#snuqctiewt .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -186,12 +192,12 @@ lgl  (1): in_reporting_delay_period
   border-left-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_caption {
+#snuqctiewt .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#eqkkidwrck .gt_title {
+#snuqctiewt .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -203,7 +209,7 @@ lgl  (1): in_reporting_delay_period
   border-bottom-width: 0;
 }
 
-#eqkkidwrck .gt_subtitle {
+#snuqctiewt .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -215,7 +221,7 @@ lgl  (1): in_reporting_delay_period
   border-top-width: 0;
 }
 
-#eqkkidwrck .gt_heading {
+#snuqctiewt .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -227,13 +233,13 @@ lgl  (1): in_reporting_delay_period
   border-right-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_bottom_border {
+#snuqctiewt .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_col_headings {
+#snuqctiewt .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -248,7 +254,7 @@ lgl  (1): in_reporting_delay_period
   border-right-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_col_heading {
+#snuqctiewt .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -268,7 +274,7 @@ lgl  (1): in_reporting_delay_period
   overflow-x: hidden;
 }
 
-#eqkkidwrck .gt_column_spanner_outer {
+#snuqctiewt .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -280,15 +286,15 @@ lgl  (1): in_reporting_delay_period
   padding-right: 4px;
 }
 
-#eqkkidwrck .gt_column_spanner_outer:first-child {
+#snuqctiewt .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#eqkkidwrck .gt_column_spanner_outer:last-child {
+#snuqctiewt .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#eqkkidwrck .gt_column_spanner {
+#snuqctiewt .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -300,11 +306,11 @@ lgl  (1): in_reporting_delay_period
   width: 100%;
 }
 
-#eqkkidwrck .gt_spanner_row {
+#snuqctiewt .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#eqkkidwrck .gt_group_heading {
+#snuqctiewt .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -330,7 +336,7 @@ lgl  (1): in_reporting_delay_period
   text-align: left;
 }
 
-#eqkkidwrck .gt_empty_group_heading {
+#snuqctiewt .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -345,15 +351,15 @@ lgl  (1): in_reporting_delay_period
   vertical-align: middle;
 }
 
-#eqkkidwrck .gt_from_md > :first-child {
+#snuqctiewt .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#eqkkidwrck .gt_from_md > :last-child {
+#snuqctiewt .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#eqkkidwrck .gt_row {
+#snuqctiewt .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -372,7 +378,7 @@ lgl  (1): in_reporting_delay_period
   overflow-x: hidden;
 }
 
-#eqkkidwrck .gt_stub {
+#snuqctiewt .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -385,7 +391,7 @@ lgl  (1): in_reporting_delay_period
   padding-right: 5px;
 }
 
-#eqkkidwrck .gt_stub_row_group {
+#snuqctiewt .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -399,15 +405,15 @@ lgl  (1): in_reporting_delay_period
   vertical-align: top;
 }
 
-#eqkkidwrck .gt_row_group_first td {
+#snuqctiewt .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#eqkkidwrck .gt_row_group_first th {
+#snuqctiewt .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#eqkkidwrck .gt_summary_row {
+#snuqctiewt .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -417,16 +423,16 @@ lgl  (1): in_reporting_delay_period
   padding-right: 5px;
 }
 
-#eqkkidwrck .gt_first_summary_row {
+#snuqctiewt .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_first_summary_row.thick {
+#snuqctiewt .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#eqkkidwrck .gt_last_summary_row {
+#snuqctiewt .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -436,7 +442,7 @@ lgl  (1): in_reporting_delay_period
   border-bottom-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_grand_summary_row {
+#snuqctiewt .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -446,7 +452,7 @@ lgl  (1): in_reporting_delay_period
   padding-right: 5px;
 }
 
-#eqkkidwrck .gt_first_grand_summary_row {
+#snuqctiewt .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -456,7 +462,7 @@ lgl  (1): in_reporting_delay_period
   border-top-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_last_grand_summary_row_top {
+#snuqctiewt .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -466,11 +472,11 @@ lgl  (1): in_reporting_delay_period
   border-bottom-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_striped {
+#snuqctiewt .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#eqkkidwrck .gt_table_body {
+#snuqctiewt .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -479,7 +485,7 @@ lgl  (1): in_reporting_delay_period
   border-bottom-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_footnotes {
+#snuqctiewt .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -493,7 +499,7 @@ lgl  (1): in_reporting_delay_period
   border-right-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_footnote {
+#snuqctiewt .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -502,7 +508,7 @@ lgl  (1): in_reporting_delay_period
   padding-right: 5px;
 }
 
-#eqkkidwrck .gt_sourcenotes {
+#snuqctiewt .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -516,7 +522,7 @@ lgl  (1): in_reporting_delay_period
   border-right-color: #D3D3D3;
 }
 
-#eqkkidwrck .gt_sourcenote {
+#snuqctiewt .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -524,72 +530,72 @@ lgl  (1): in_reporting_delay_period
   padding-right: 5px;
 }
 
-#eqkkidwrck .gt_left {
+#snuqctiewt .gt_left {
   text-align: left;
 }
 
-#eqkkidwrck .gt_center {
+#snuqctiewt .gt_center {
   text-align: center;
 }
 
-#eqkkidwrck .gt_right {
+#snuqctiewt .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#eqkkidwrck .gt_font_normal {
+#snuqctiewt .gt_font_normal {
   font-weight: normal;
 }
 
-#eqkkidwrck .gt_font_bold {
+#snuqctiewt .gt_font_bold {
   font-weight: bold;
 }
 
-#eqkkidwrck .gt_font_italic {
+#snuqctiewt .gt_font_italic {
   font-style: italic;
 }
 
-#eqkkidwrck .gt_super {
+#snuqctiewt .gt_super {
   font-size: 65%;
 }
 
-#eqkkidwrck .gt_footnote_marks {
+#snuqctiewt .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#eqkkidwrck .gt_asterisk {
+#snuqctiewt .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#eqkkidwrck .gt_indent_1 {
+#snuqctiewt .gt_indent_1 {
   text-indent: 5px;
 }
 
-#eqkkidwrck .gt_indent_2 {
+#snuqctiewt .gt_indent_2 {
   text-indent: 10px;
 }
 
-#eqkkidwrck .gt_indent_3 {
+#snuqctiewt .gt_indent_3 {
   text-indent: 15px;
 }
 
-#eqkkidwrck .gt_indent_4 {
+#snuqctiewt .gt_indent_4 {
   text-indent: 20px;
 }
 
-#eqkkidwrck .gt_indent_5 {
+#snuqctiewt .gt_indent_5 {
   text-indent: 25px;
 }
 
-#eqkkidwrck .katex-display {
+#snuqctiewt .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#eqkkidwrck div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#snuqctiewt div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -772,7 +778,7 @@ lgl  (1): in_reporting_delay_period
 <p>This table displays the first 10 lines (so from 2024 to 2019) of the UKHSA data for the number of lead cases identified each year among children in England from 2016 to 2025.</p>
 <p>There is an issue in the Moodle explanation here as it suggests the head() function within the gt() function without a number specified defaults to the visualization of 10 lines, however, the default is actually 6.</p>
 <div class="cell">
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(lead_exposure, <span class="fu">aes</span>(<span class="at">x =</span> year, <span class="at">y =</span> metric_value)) <span class="sc">+</span> <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">"springgreen3"</span>) <span class="sc">+</span> <span class="fu">xlab</span>(<span class="st">"Year"</span>) <span class="sc">+</span> <span class="fu">ylab</span>(<span class="st">"Number of cases"</span>) <span class="sc">+</span> <span class="fu">ggtitle</span>(<span class="st">"Cases of Lead Exposure by Year"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggplot</span>(lead_exposure, <span class="fu">aes</span>(<span class="at">x =</span> year, <span class="at">y =</span> metric_value)) <span class="sc">+</span> <span class="fu">geom_line</span>(<span class="at">colour =</span> <span class="st">"springgreen3"</span>) <span class="sc">+</span> <span class="fu">xlab</span>(<span class="st">"Year"</span>) <span class="sc">+</span> <span class="fu">ylab</span>(<span class="st">"Number of cases"</span>) <span class="sc">+</span> <span class="fu">ggtitle</span>(<span class="st">"Cases of Lead Exposure by Year"</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
